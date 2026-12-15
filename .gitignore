@@ -1,0 +1,5 @@
+# Binaires compiles a la racine du module
+/gator
+
+# Fichier de configuration local (contient le mot de passe Postgres)
+.gatorconfig.json
